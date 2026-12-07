@@ -1,0 +1,20 @@
+10 candidates for Your Cat's Name and Why It's Called That (one line, plain text; brief: short and honest beats long and invented; most memorable reason wins).
+Duel criterion: name + real reason, memorability, honesty (a behaviour, not an invented backstory).
+
+K1 (116): Mochi — named after the rice cake, because he sits on the keyboard like a warm, square, slightly sticky blob.
+K2 (121): Chairman Meow — he claimed the armchair on day one and has held the seat through three elections, all rigged by him.
+K3 (WINNER, 111): Router — because every night at 3am he sprints across the house like a reboot, and nothing was ever plugged in.
+K4 (108): Tax — named after the bill, because he takes a cut of everything: my food, my chair, my sleep.
+K5 (121): Biscuit — he was found in a biscuit tin as a kitten, and he still tries to climb back into every box he sees.
+K6 (100): Shadow — he follows me room to room, then judges me from the dark like a tiny landlord.
+K7 (110): Noodle — he went limp in my arms the first time I picked him up, like a boiled noodle, and never stopped.
+K8 (113): Captain — he claimed the top of the bookshelf on his first day and has supervised the house from there ever since.
+K9 (103): Tofu — white, square, silent, and somehow always in the exact spot where I am about to step.
+K10 (111): Sardine — he arrived in a tin-sized box on a rainy night and has smelled faintly of the sea ever since.
+
+Duel notes (pairwise, winner advances):
+- K3 vs K2: K3 wins — Chairman Meow is a pun about the name; Router is a name about the cat's behaviour, which is what the brief rewards.
+- K3 vs K4: K3 wins — Tax is a good list ("food, chair, sleep") but K3's 3am sprint is a behaviour every owner recognises, and its turn is sharper.
+- K3 vs K7: K3 wins — Noodle's limp-first-pickup is sweet and honest, but K3's reboot image is more memorable and repeatable.
+- K3 vs K6: K3 wins — Shadow's tiny-landlord judge is close, but K3 has the stronger closing turn ("nothing was ever plugged in").
+Winner rationale: the only candidate whose reason is a nightly behaviour with a turn that reframes it — the name is earned by what the cat does, every night at 3am.
