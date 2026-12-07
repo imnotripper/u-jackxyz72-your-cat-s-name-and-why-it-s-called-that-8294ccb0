@@ -16,6 +16,10 @@ Entry for [Your Cat's Name and Why It's Called That: One Line](https://make.fun/
 
 The brief wants the name plus the real reason, short and honest over long and invented — and the reason here is a behaviour every cat owner recognises instantly: the 3am zoomies. "Like a reboot" names it in one image, and the closing turn — nothing was ever plugged in — is the joke: the house has no device to reboot, only a cat who behaves like one. It is a name earned by what the cat actually does, every single night, which is what makes it memorable rather than cute.
 
+## Why this name
+
+Router works because the name is not really a joke — it is a diagnosis the whole household had already agreed on before anyone said it out loud. Every night at 3am he sprints across the house like a reboot, except nothing was ever plugged in, so the name simply files the behaviour under the only category that fits. Names like this stick because they are re-earned nightly: each 3am sprint is fresh evidence that the household named him correctly.
+
 ## Why it wins the judge's brief
 
 The house judge compares names by how memorable their reasons are.
